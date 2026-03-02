@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Glassmorphic Calculator | Modern Online Math Tool</title>
+    <meta name="title" content="Glassmorphic Calculator | Modern Online Math Tool">
+    <meta name="description"
+        content="A fast, responsive, and beautiful glassmorphic calculator. Features backspace, history display, and smooth UI animations. Free to use online.">
+    <meta name="keywords"
+        content="calculator, online calculator, glassmorphism, responsive calculator, math tool, glass ui">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Modern Glassmorphic Calculator">
+    <meta property="og:description" content="Experience math with a stunning modern interface. Responsive and free.">
+    <meta property="og:image" content="https://yourdomain.com/preview.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Modern Glassmorphic Calculator">
+    <meta property="twitter:description" content="Beautiful glassmorphism UI for your daily calculations.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="calculator" aria-label="Calculator Interface">
+        <header class="display">
+            <div id="equation" aria-live="polite"></div>
+            <div id="result" aria-live="polite">0</div>
+        </header>
+
+        <section class="grid">
+            <button class="op-text" onclick="clearAll()">C</button>
+            <button class="op-text" onclick="backspace()">⌫</button>
+            <button class="op-text" onclick="appendOp('%')">%</button>
+            <button class="op-text" onclick="appendOp('/')">÷</button>
+            <button onclick="appendNum('7')">7</button>
+            <button onclick="appendNum('8')">8</button>
+            <button onclick="appendNum('9')">9</button>
+            <button class="op-text" onclick="appendOp('*')">×</button>
+            <button onclick="appendNum('4')">4</button>
+            <button onclick="appendNum('5')">5</button>
+            <button onclick="appendNum('6')">6</button>
+            <button class="op-text" onclick="appendOp('-')">−</button>
+            <button onclick="appendNum('1')">1</button>
+            <button onclick="appendNum('2')">2</button>
+            <button onclick="appendNum('3')">3</button>
+            <button class="op-text" onclick="appendOp('+')">+</button>
+            <button class="zero-btn" onclick="appendNum('0')">0</button>
+            <button onclick="appendNum('.')">.</button>
+            <button class="equal-btn" onclick="solve()">=</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
